@@ -1,7 +1,4 @@
-#  Proximity Touchpoints Catalog
-
-
-## Secciones disponibles para MLBusinessComponents
+### Secciones disponibles para MLBusinessComponents
 
 
 ### 1. FLEX_COVER_CAROUSEL
